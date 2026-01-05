@@ -1,0 +1,75 @@
+[
+  {
+    "category": "Guide",
+    "members": [
+      {
+        "id": "g1",
+        "name": "Dr. A. Sharma",
+        "role": "Faculty Guide",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+      }
+    ]
+  },
+  {
+    "category": "Mentors",
+    "members": [
+      {
+        "id": "m1",
+        "name": "Prof. R. Verma",
+        "role": "Technical Mentor",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "id": "m2",
+        "name": "Prof. S. Gupta",
+        "role": "Event Mentor",
+        "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+      }
+    ]
+  },
+  {
+    "category": "Core Members",
+    "members": [
+      { "id": "c1", "name": "Rahul Deshmukh", "role": "Chairperson", "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "c2", "name": "Priya Singh", "role": "Vice-Chairperson", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "c3", "name": "Amit Patel", "role": "Secretary", "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "c4", "name": "Sneha Reddy", "role": "Joint Secretary", "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "c5", "name": "Vikram Malhotra", "role": "Treasurer", "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "c6", "name": "Anjali Kumar", "role": "Web Master", "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" }
+    ]
+  },
+  {
+    "category": "Heads",
+    "members": [
+      { "id": "h1", "name": "Arjun Nair", "role": "Technical Head", "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h2", "name": "Zara Khan", "role": "Event Head", "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h3", "name": "Rohan Das", "role": "Design Head", "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h4", "name": "Ishita Roy", "role": "Marketing Head", "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h5", "name": "Karan Mehta", "role": "Publicity Head", "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h6", "name": "Meera Joshi", "role": "Content Head", "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h7", "name": "Dev Singh", "role": "Logistics Head", "image": "https://images.unsplash.com/photo-1522075469751-3a3694fb60ed?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "h8", "name": "Sanya Kapoor", "role": "Social Media Head", "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" }
+    ]
+  },
+  {
+    "category": "Co-Heads",
+    "members": [
+      { "id": "ch1", "name": "Aditya Rao", "role": "Technical Co-Head", "image": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch2", "name": "Nisha Patel", "role": "Event Co-Head", "image": "https://images.unsplash.com/photo-1515020617130-eca6661c4469?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch3", "name": "Varun Sharma", "role": "Design Co-Head", "image": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch4", "name": "Kriti Sanon", "role": "Marketing Co-Head", "image": "https://images.unsplash.com/photo-1534751516042-428629187397?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch5", "name": "Rishabh Pant", "role": "Publicity Co-Head", "image": "https://images.unsplash.com/photo-1528892952291-009c663ce843?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch6", "name": "Tara Sutaria", "role": "Content Co-Head", "image": "https://images.unsplash.com/photo-1496345875659-11f7dd282d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "ch7", "name": "Kabir Singh", "role": "Logistics Co-Head", "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" }
+    ]
+  },
+  {
+    "category": "Volunteers",
+    "members": [
+      { "id": "v1", "name": "Aryan Gupta", "role": "Volunteer", "image": "https://images.unsplash.com/photo-1521119989659-a83eee488058?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "v2", "name": "Simran Kaur", "role": "Volunteer", "image": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "v3", "name": "Rohan Mehra", "role": "Volunteer", "image": "https://images.unsplash.com/photo-1463453091185-61582044d556?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" },
+      { "id": "v4", "name": "Pooja Hegde", "role": "Volunteer", "image": "https://images.unsplash.com/photo-1529139574466-a302391909c7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" }
+    ]
+  }
+]

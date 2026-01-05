@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Inauguration Ceremony 2023",
+    "image": "https://images.unsplash.com/photo-1544531586-fde5298cdd40?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Tech Talk with Industry Experts",
+    "image": "https://images.unsplash.com/photo-1515168816537-c971d8e614d9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Annual Hackathon",
+    "image": "https://images.unsplash.com/photo-1504384308090-c54be3852f9d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Workshop on IoT",
+    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Coding Competition Winners",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Team Outing",
+    "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+  }
+]
