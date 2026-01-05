@@ -1,4 +1,5 @@
 import { Linkedin, Instagram, Mail } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   return (
@@ -16,10 +17,10 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4 text-ieee-navy">Quick Links</h4>
             <ul className="space-y-2 text-ieee-gray text-sm">
-              <li><a href="/events" className="hover:text-ieee-navy transition-colors">Events</a></li>
-              <li><a href="/team" className="hover:text-ieee-navy transition-colors">Our Team</a></li>
-              <li><a href="/gallery" className="hover:text-ieee-navy transition-colors">Gallery</a></li>
-              <li><a href="/about" className="hover:text-ieee-navy transition-colors">About Us</a></li>
+              <li><Link to="/events" className="hover:text-ieee-navy transition-colors">Events</Link></li>
+              <li><Link to="/team" className="hover:text-ieee-navy transition-colors">Our Team</Link></li>
+              <li><Link to="/gallery" className="hover:text-ieee-navy transition-colors">Gallery</Link></li>
+              <li><Link to="/about" className="hover:text-ieee-navy transition-colors">About Us</Link></li>
             </ul>
           </div>
           
