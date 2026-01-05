@@ -1,15 +1,7 @@
-import { useState } from 'react';
-import { Calendar, Clock, Inbox } from 'lucide-react';
+import { Calendar, Inbox } from 'lucide-react';
 import eventsData from '../data/events.json';
 
 const Events = () => {
-  const [filter, setFilter] = useState('all'); // all, upcoming, completed
-
-  const filteredEvents = eventsData.filter(event => {
-    if (filter === 'all') return true;
-    return event.status === filter;
-  });
-
   const upcomingEvents = eventsData.filter(event => event.status === 'upcoming');
   const completedEvents = eventsData.filter(event => event.status === 'completed');
 
